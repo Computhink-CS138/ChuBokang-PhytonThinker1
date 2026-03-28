@@ -1,207 +1,166 @@
-# Lesson 9 - If Statements
+# Lesson 8 - Importing Libraries, Boolean & Conditions
 
-# Recap 1: Dice Roll Simulator
-Generate and print 3 random numbers between 1 and 6, followed
-by an output of 'True' if all 3 numbers are either even or odd.
+## Recap 1: Product of 5 numbers
 
-Example:
-1st number: 6
-2nd number: 4
-3rd number: 6
-All numbers are even/odd: True
+Write a program to calculate the product (multiplication) of 5
+numbers.
 
-1. Import the 'random' library
-2. Create 3 variables to hold a random number that is between
-   1 and 6, generated using 'random.randint()'
-3. Using string concatenation, print the generated number for
-   each of the 3 numbers
-4. Using the '%' and '==' operator, check if each number is
-   divisible by 2 (remainder = 0)
-5. Using multiple '==' operators, a new variable 'all_even_odd'
-   should be assigned 'True' if all 3 numbers are either all
-   even or all odd numbers.
-6. Print if "All numbers are even/odd" is 'True' or 'False'
+1. Using a for loop, ask the user for 5 numbers one at a time.
+2. Calculate the multiplication for these 5 numbers and print
+   it out.
+   
+---------------------------------------------------------------
 
---------------------------------------------------------------
+## Task 1: 'time' library
 
-# Task 1: Flowchart for Library Reminder
-Draw out the flowchart (on a piece of paper) of a program
-to remind borrowers to return their books
+**Task 1a**:
+Import the 'time' library and make use of the 'time.sleep()'
+function to create a 10 seconds countdown timer that counts
+to 1, printing the number of seconds remaining every second.
 
-1. Ask the user to input the number of days a book has been
-   borrowed
-2. If the book has been borrowed for more than 25 days:
-    print "Remember to return your book!"
+**Task 1b**:
+Modify your code from Task 1a to include an 'input()' function
+asking the user for the number to countdown from, before
+counting down every second from the number given by the user.
 
---------------------------------------------------------------
+---------------------------------------------------------------
 
-# Task 2: Converting Library Reminder flowchart
-#         into code
-Translate the flowchart that you have drawn (shown on screen)
-into Python code.
+## Task 2: 'random' library
 
-1. Ask the user to input the number of days a book has been
-   borrowed
-2. If the book has been borrowed for more than 25 days:
-    print "Remember to return your book!"
+**Task 2a**:
+Import the 'random' library and create a program that randomly
+output a number between 1 to 6
 
-Hint: remember to typecast your variables!
+**Task 2b**:
+Using the 'random' library, create 20 numbers between 0 and
+9999 randomly.
 
---------------------------------------------------------------
+---------------------------------------------------------------
 
-# Task 3: Random Number Guesser I
+## Task 3: Print Boolean Value & Condition
+
 **Task 3a**:
-Draw out the flowchart (on a piece of paper) of a program for
-the user to guess a magic number:
-
-1. Generate a random integer between 1 to 10
-2. Ask the user to guess a number
-3. If the user guesses correctly:
-    print "That's the magic number!"
+Assign a boolean value to a variable and print it.
 
 **Task 3b**:
-Translate the flowchart that you have drawn (shown on screen)
-into Python code.
+Create 2 variables both holding the "True" boolean.
+Print out the result of comparing the 2 variables using
+the "==" operator.
 
---------------------------------------------------------------
+**Task 3c**:
+Now, assign 1 variable the "True" boolean, and assign another
+variable the "False" boolean.
 
-# Task 4: Apple Shop
-**Task 4a**:
-Draw out the flowchart (on a piece of paper) of a program for
-the user to buy apples and calculate the price.
+Print out the result of comparing the 2 variables using
+the "==" operator.
 
-Each apple costs $1
+---------------------------------------------------------------
 
-1. Ask the user how many apples they want to buy
-2. If the user wants to buy more than 10 apples:
-   print "You will get a 10% discount for buying that many
-   apples!"
-4. Print the price of the purchase
+## Task 4: Random Number Guessing Game
 
-**Task 4b**:
-Translate the flowchart that you have drawn (shown on screen)
-into Python code.
+Create a simple program to guess a random number:​
+- Create a variable called ‘random_num’ and assign a random integerbetween 1 to 10.​
+- Ask the user for an input 'guess'​
 
---------------------------------------------------------------
+Your program will check if ‘guess’ is equal to 'random_num'.​
 
-# Task 5: Fruits Shop
-**Task 5a**:
-Draw out the flowchart (on a piece of paper) of a program for
-the fruit shop, "FruitiFresh". FruitiFresh sells 2 fruits,
-Apple & Orange with the following pricing scheme:
+The output should be one of the following:​
+- If the answer is correct – output "Correct!" ​
+- If the answer is wrong – output "Wrong!​
 
-Apple:
-1 Apple = 60 cents
-If buy more than 5 apples, get 10% discount for all apples
+---------------------------------------------------------------
 
-Orange:
-1 Orange = 90 cents
-If buy more than 5 oranges, get 10% discount for all oranges
+## Task 5: Math Question Generator
 
-You want to create a program that:
-1. Asks the user for the number of apples and oranges they
-   want to buy.
-2. Print total price of the fruits
+Create a simple program that generate 2 numbers
+between 1 and 50 that the user must add together.​
 
-**Task 5b**:
-Translate the flowchart that you have drawn (shown on screen)
-into Python code.
+Ask the user to input the answer.​
 
---------------------------------------------------------------
+The output should be one of the following:​
+- If the answer is correct – output "Correct!"​
+- If the answer is wrong – output "Wrong!​
 
-# Task 6: Flowchart for Temperature Monitor
-You are analyzing daily temperature readings over a week.
-Write a program to count how many days had a temperature
-that is greater than 30.
+---------------------------------------------------------------
 
-Draw out the flowchart (on a piece of paper) of the above
-program.
+## Task 6: Random Multiplication Quiz
 
-1. Start with creating and assigning the variable
-   "positive_days" to 0 before the loop.
-2. Use a for loop to iterate through each day of the week
-   (7 times)
-3. In each iteration the loop, prompt the user to input the
-   temperature for the day.
-4. Use an 'if' condition to check if the temperature is greater
-   than 30. If so, increase the variable 'positive_days' by
-   1
-5. After the loop, print the count of days with temperature
-   higher than 30.
+Create a program that generates a certain number of
+random multiplication questions.​
+1. Ask the user to input how many questions should be asked.​
+2. Multiply 2 random numbers between 1 and10 and save the 'answer'.​
+3. Ask the user to input their answer, 'user_answer'.​
+4. Check if 'user_answer' is equal to 'answer'.
 
---------------------------------------------------------------
+The output should be one of the following:​
+- If the answer is correct – output "Correct!" ​
+- If the answer is wrong – output "Wrong!​
 
-# Task 7: Converting Temperature Monitor flowchart
-#         into code
-Translate the flowchart that you have drawn (shown on screen)
-into Python code.
+---------------------------------------------------------------
 
-1. Start with creating and assigning the variable
-   'positive_days' to 0 before the loop.
-2. Use a 'for' loop to iterate through each day of the week
-   (7 times)
-3. In each iteration, prompt the user to input the
-   temperature for the day.
-4. Use an 'if' condition to check if the temperature is greater
-   than 30. If so, increase the variable 'positive_days' by
-   1
-5. After the loop, print the count of days with temperature
-   higher than 30.
+## Task 7: Even or Odd Checker
 
---------------------------------------------------------------
+Write a program that asks the user to enter a number. The
+program then tells the user whether the number is even
+(True) or odd (False).
 
-# Task 8: Summing Positive Numbers
-**Task 8a**:
-Draw out the flowchart (on a piece of paper) of a program
-that will calculate the total sum of **savings** 
-(include in total only if savings for that day is positive)
-from a week's worth of data provided by the user every day.
+Your program needs to:
+1. Ask user for an integer input.
+2. Check if there is any remainder when user input is divided
+   by 2 (using '%').
+3. Print 'True' if number is even, otherwise print 'False'.
 
-1. Create and assign 'sum' variable to 0.
-2. Use a 'for' loop to iterate through each day of the week
-   (7 times)
-3. In each iteration, prompt the user to input the
-   savings for the day.
-4. Use an if condition to check if the savings is greater
-   than 0. If so, increase the variable 'sum' by
-   that day's savings.
-5. After the loop, print the sum of savings for that week
+---------------------------------------------------------------
 
-**Task 8b**:
-Translate the flowchart that you have drawn (shown on screen)
-into Python code.
+## Task 8: Multiple Check Program
 
---------------------------------------------------------------
+Create a program where the user enters 2 numbers. The
+program then checks if the first number is a multiple of
+the second number.
 
-# Task 9: Experience Survey
-**Task 9a**:
-Draw out the flowchart (on a piece of paper) of the following:
+Your program needs to:
+1. Get user to input 2 numbers.
+2. Check if there is any remainder when number #1 is divided
+   by number #2
+3. Print 'True' if number #1 is a multiple of number #2,
+   otherwise print 'False'.
 
-As part of a data analysis, you would like to create a program
-that surveys 10 hotel guests on their hotel experience based
-on a rating from 1 to 5.
+---------------------------------------------------------------
 
-The program will keep a tally of the number of "desirable"
-ratings (higher than 3), and the number of "undesirable"
-ratings (3 and lower).
+## Challenge 1: Multiple Check Program
 
-The program will print the number of desirable and undesirable
-ratings after surveying 10 guests.
+Create a console-based quiz game that tests the user on general
+knowledge questions. The game will keep track of the user’s score
+and provide immediate feedback on each question.​
 
-1. Create 2 counter variables, "desirable" and "undesirable",
-   assigning each of them the value of 0
-2. Create a 'for' loop that repeats 10 times
-3. In each interation, ask the hotel guest to rate between
-   1 to 5.
-4. If the rating given is higher than 3, increase the
-   "desirable" variable by 1
-5. If the rating given is 3 and lower, increase the "undeisrable"
-   variable by 1.
-6. At the end of the 'for' loop, print the result in the
-   following format:
+Hints:​
+- Your input() is always a string, andupper or lower case matters.​
+- i.e. "Hello" != "hello"​
+- Use .lower() or .upper() to change toa same case.​
 
-   Desirable ratings: <results>, Undesirable ratings: <results>
+---------------------------------------------------------------
 
-**Task 9b**:
-Translate the flowchart that you have drawn (shown on screen)
-into Python code.
+## Challenge 2: Guess the Number Game
+
+Write a Python program that generates a random number between 1 and 100
+and then allows the user to guess what the number is. The program should give
+the user feedback on whether their guess is too high, too low, or correct. The
+user should have a limited number of attempts to guess the number correctly.​
+
+Advanced features:​
+
+1. Allow the user to choose a difficulty level at the beginning of the
+game, which will adjust the range from which the random number
+is generated, or the number of attempts allowed.​
+
+2. Implement a scoring system where the user starts with a certain
+score, and points are deducted based on the number of attempts
+taken to guess the number correctly. The fewer attempts used, the
+higher the final score.​
+
+3. After a game finishes, whether the user guesses the number or
+runs out of attempt, offer them the option to play again.​
+
+4. Provide a hint after a certain number of incorrect guesses, such as
+indicating if the guess is within a certain range of the target
+number (e.g. within 10 numbers higher or lower).​

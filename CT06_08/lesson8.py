@@ -46,8 +46,8 @@
 #                                                Task 5
 # import random
 # num1 = random.randint(1, 10)
-# guess = int(input("Guess the number! "))
-# 7
+guess = int(input("Guess the number! "))
+7
 
 # print("The random number is: " + str(num1))
 # print(guess == num1)
